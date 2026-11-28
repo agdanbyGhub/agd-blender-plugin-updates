@@ -10,5 +10,9 @@
     "favourites_pro":  {
                            "version":  "0.5.0",
                            "url":  "https://github.com/agdanbyGhub/agd-blender-plugin-public/releases/download/favourites_pro-v0.5.0/favourites_pro-0.5.0.zip"
-                       }
+                       },
+    "dynamic_sculpt_direction":  {
+                                     "version":  "0.1.0",
+                                     "url":  "https://github.com/agdanbyGhub/agd-blender-plugin-public/releases/download/dynamic_sculpt_direction-v0.1.0/dynamic_sculpt_direction-0.1.0.zip"
+                                 }
 }
