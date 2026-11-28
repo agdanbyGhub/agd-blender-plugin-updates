@@ -1,8 +1,4 @@
 {
-    "blender_toolbox":  {
-                            "version":  "0.3.0",
-                            "url":  "https://di3sel3d.gumroad.com/l/di3sel3d_toolbox"
-                        },
     "light_quick_flip":  {
                              "version":  "0.1.0",
                              "url":  "https://github.com/agdanbyGhub/agd-blender-plugin-public/releases/download/light_quick_flip-v0.1.0/light_quick_flip-0.1.0.zip"
@@ -10,5 +6,9 @@
     "favourites_pro":  {
                            "version":  "0.4.0",
                            "url":  "https://github.com/agdanbyGhub/agd-blender-plugin-public/releases/download/favourites_pro-v0.4.0/favourites_pro-0.4.0.zip"
-                       }
+                       },
+    "blender_toolbox":  {
+                            "version":  "0.3.0",
+                            "url":  "https://github.com/agdanbyGhub/agd-blender-plugin-public/releases/download/blender_toolbox-v0.3.0/blender_toolbox-0.3.0.zip"
+                        }
 }
